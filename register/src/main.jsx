@@ -8,7 +8,7 @@ const router = createBrowserRouter([
   {
     {path: '/', loader:()=> redirect("/app")},
     {Component: App,}
-  },
+  }
 ])
 
 createRoot(document.getElementById('root')).render(
