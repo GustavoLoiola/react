@@ -1,5 +1,6 @@
 import { getHex } from './colors.js'
 import { useState} from 'react'
+import Card from './components/Card.jsx'
 import './App.css'
 import './App.css'
 
@@ -27,17 +28,13 @@ export default function App() {
       <div style={{display: 'flex'}}>
         {palete.map((color) => (
 
-          <div key={color.id}
-            style={{backgroundColor:color.hex, height:200, flex:1}}
-            >
+          <Card key={color.id} hex={color.hex}>
 
-            {color.hex}
-
-          </div>
+          </Card>
 
         ))}
       </div>
-      
+
     </div>
   )
 }
