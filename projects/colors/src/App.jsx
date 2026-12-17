@@ -21,11 +21,14 @@ export default function App() {
   const[palete, setPalete] = useState(generatePalete());
 
   return (
-    <div>
-      <h1>Gerador de paleta de cores</h1>
-      <button onClick={()=> setPalete(generatePalete())}>Gerar nova paleta</button>
+    <main>
       
-      <div style={{display: 'flex'}}>
+      <header>
+        <h1 id='title'>Gerador de paleta de cores</h1>
+        <button id='generate'  onClick={()=> setPalete(generatePalete())}>Gerar nova paleta</button>
+      </header>
+      
+      <div id='color-div'  style={{display: 'flex'}}>
         {palete.map((color) => (
 
           <Card key={color.id} hex={color.hex}>
@@ -35,6 +38,6 @@ export default function App() {
         ))}
       </div>
 
-    </div>
+    </main>
   )
 }
